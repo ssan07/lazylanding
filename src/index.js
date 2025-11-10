@@ -4,12 +4,14 @@ import './index.css';
 import App from './Layouts/App';
 import reportWebVitals from './reportWebVitals';
 import {BrowserRouter} from 'react-router-dom'
+import Navbar from './Components/Navbar/Navbar';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
   <BrowserRouter>
     <App />
+    {/* <Navbar /> */}
   </BrowserRouter>
   </React.StrictMode>
 );

@@ -1,11 +1,24 @@
-{"cards":[
-  {"k":1,"linkurl": "/places/pic1.jpg", "locn": "Grand Canyon, Arizona, USA", "price": " $899", "days": "3 days and 2 nights" },
-  {"k":2,"linkurl": "/places/pic2.jpg", "locn": "Machu Picchu, Peru", "price": "$1,299", "days": "5 days and 4 nights" },
-  {"k":3,"linkurl": "/places/pic3.jpg", "locn": "Santorini, Greece", "price": "$1,499", "days": "4 days and 3 nights" },
-  {"k":4,"linkurl": "/places/pic4.jpg", "locn": "Banff National Park, Canada", "price": "$1,099", "days": "3 days and 2 nights" },
-  {"k":5,"linkurl": "/places/pic5.jpg", "locn": "Torres del Paine National Park, Chile", "price": "$1,399", "days": "5 days and 4 nights" },
-  {"k":6,"linkurl": "/places/pic6.jpg", "locn": "Fiordland National Park, New Zealand", "price": "$1,599", "days": "6 days and 5 nights" },
-  {"k":7,"linkurl": "/places/pic7.jpg", "locn": "Iguaçu Falls, Argentina/Brazil", "price": "$1,199", "days": "3 days and 2 nights" },
-  {"k":8,"linkurl": "/places/pic8.jpg", "locn": "Zhangjiajie National Forest Park, China", "price": "$1,099", "days": "4 days and 3 nights" },
-  {"k":9,"linkurl": "/places/pic9.jpg", "locn": "The Dolomites, Italy", "price": "$1,299", "days": "5 days and 4 nights" }
-]}
+{
+  "cards": [
+    { "k": 1, "linkurl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb", "locn": "Banff National Park, Canada", "price": "$1,099", "days": "3 days and 2 nights" },
+    { "k": 2, "linkurl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e", "locn": "Santorini, Greece", "price": "$1,499", "days": "4 days and 3 nights" },
+    { "k": 3, "linkurl": "https://images.unsplash.com/photo-1580834341580-8c17a3a630ca", "locn": "Petra, Jordan", "price": "$1,499", "days": "4 days and 3 nights" },
+    { "k": 4, "linkurl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee", "locn": "Hallstatt, Austria", "price": "$1,399", "days": "5 days and 4 nights" },
+    { "k": 5, "linkurl": "https://images.unsplash.com/photo-1475518845976-0fd87b7e4e5d", "locn": "Aurora Borealis, Iceland", "price": "$1,999", "days": "4days and 3 nights" },
+    { "k": 6, "linkurl": "https://plus.unsplash.com/premium_photo-1697729955700-6004e5402a74", "locn": "Iguazu Falls, Brazil/Argentina", "price": "$1,199", "days": "3 days and 2 nights" },
+    { "k": 7, "linkurl": "https://images.unsplash.com/photo-1587139223877-04cb899fa3e8", "locn": "Great Barrier Reef, Australia", "price": "$1,399", "days": "5days and 4 nights" },
+    { "k": 8, "linkurl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb", "locn": "Zhangjiajie Forest Park, China", "price": "$1,099", "days": "4days and 3 nights" },
+    { "k": 9, "linkurl": "https://images.unsplash.com/photo-1589087575290-519f528dfe5e", "locn": "Machu Picchu, Peru", "price": "$1,299", "days": "5days and 4 nights" },
+    { "k": 10, "linkurl": "https://images.unsplash.com/photo-1508672019048-805c876b67e2", "locn": "Torres del Paine, Chile", "price": "$1,399", "days": "5days and 4 nights" },
+    { "k": 11, "linkurl": "https://plus.unsplash.com/premium_photo-1661914178431-fc899737a386", "locn": "Paris at Night, France", "price": "$1,299", "days": "3 days and 2 nights" },
+    { "k": 12, "linkurl": "https://plus.unsplash.com/premium_photo-1661964177687-57387c2cbd14", "locn": "Mount Fuji, Japan", "price": "$1,099", "days": "3 days and 2 nights" },
+    { "k": 13, "linkurl": "https://images.unsplash.com/photo-1513997759259-48cbd481c69c", "locn": "Bryce Canyon, USA", "price": "$899", "days": "3 days and 2 nights" },
+    { "k": 14, "linkurl": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29", "locn": "Sossusvlei, Namibia", "price": "$1,399", "days": "5days and 4 nights" },
+    { "k": 15, "linkurl": "https://images.unsplash.com/photo-1444065381814-865dc9da92c0", "locn": "Uluru, Australia", "price": "$999", "days": "3 days and 2 nights" },
+    { "k": 16, "linkurl": "https://images.unsplash.com/photo-1618422961086-94c94541ecef", "locn": "Ilulissat Icefjord, Greenland", "price": "$1,799", "days": "4days and 3 nights" },
+    { "k": 17, "linkurl": "https://images.unsplash.com/photo-1532408840957-031d8034aeef", "locn": "Bora Bora, French Polynesia", "price": "$2,299", "days": "5days and 4 nights" },
+    { "k": 18, "linkurl": "https://plus.unsplash.com/premium_photo-1694475648285-aefab04c1a77", "locn": "Yellowstone National Park, USA", "price": "$1,399", "days": "5days and 4 nights" },
+    { "k": 19, "linkurl": "https://images.unsplash.com/photo-1501785888041-af3ef285b470", "locn": "Lake Bled, Slovenia", "price": "$1,199", "days": "4 days and 3 nights" },
+    { "k": 20, "linkurl": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce", "locn": "Moraine Lake, Canada", "price": "$1,099", "days": "3 days and 2 nights" }
+  ]
+}

@@ -1,22 +1,22 @@
-import React from 'react'
-import { Route, Routes } from 'react-router-dom'
-import { useLocation } from 'react-router-dom'
-import Home from '../Pages/Home/Home'
-import Login from '../Pages/Login/Login'
-import Destinations from '../Pages/Destinations/Destinations'
+import React, { Suspense, lazy } from 'react'
+import { Route, Routes, useLocation } from 'react-router-dom'
 import Navbar from '../Components/Navbar/Navbar'
-import About from '../Pages/About/About'
-import Booknow from '../Pages/Booknow/Booknow'
-import Contacts from '../Pages/Contacts/Contacts'
+
+
+const Home = lazy(() => import('../Pages/Home/Home'))
+const Login = lazy(() => import('../Pages/Login/Login'))
+const Destinations = lazy(() => import('../Pages/Destinations/Destinations'))
+const About = lazy(() => import('../Pages/About/About'))
+const Booknow = lazy(() => import('../Pages/Booknow/Booknow'))
+const Contacts = lazy(() => import('../Pages/Contacts/Contacts'))
 
 function App() {
   const location = useLocation().pathname === '/';
+
   return (
     <>
-
       {!location && <Navbar />}
-      {/* <Login/> */}
-      
+      <Suspense fallback={<div className="text-center pt-10 text-xl font-bold">Loading...</div>}>
         <Routes>
           <Route path='/' element={<Login />} />
           <Route path='/home' element={<Home />} />
@@ -25,8 +25,9 @@ function App() {
           <Route path='/destinations' element={<Destinations />} />
           <Route path='/contacts' element={<Contacts />} />
         </Routes>
+      </Suspense>
     </>
   )
 }
 
-export default App
+export default App;

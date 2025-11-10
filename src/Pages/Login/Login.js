@@ -28,19 +28,19 @@ function Login() {
 
         <div className="log relative flex justify-center text-[1.5rem] items-center w-full h-full">
 
-          <form className="form1 bg-white bg-opacity-25 p-5 text-center rounded-lg shadow-lg z-10" type="submit" onSubmit={handleSubmit}>
-            <div className="loginc text-center pb-2 text-[4rem] text-red-500">Login Now</div>
-            <label>Name:<span className="req text-red-500">*</span> </label><br /><input className='rounded-[20px] text-center' type="text" placeholder="ajay"
-              required /><br /><br />
-            <label>Email:<span className="req text-red-500">*</span> </label><br /><input className='rounded-[20px] text-center' type="email"
-              placeholder="ajay@yahoo.com" required /><br /><br />
-                          <label>Phone:<span className="req text-red-500">*</span> </label><br /><input className='rounded-[20px] text-center ' type="tel" inputMode="numeric" 
-              pattern="[0-9]{10}" title="Please enter a 10-digit phone number" placeholder="9876543210" required/><br /><br />
-            <label>Password:<span className="req text-red-500">*</span> </label><br /><input className='rounded-[20px] text-center' id="pwd" type="password"
-              title="Enter your password" placeholder="*********" required/><br /><br />
+          <form className="form1 bg-white p-5 text-center rounded-lg shadow-lg z-10 flex flex-col justify-evenly xl: bg-opacity-30 lg:  bg-opacity-25 md: bg-opacity-20 sm: bg-opacity-15" type="submit" onSubmit={handleSubmit}>
+            <div className="loginc text-center pb-2 text-red-500 xl:text-[4rem] lg:text-[3.5rem] md:text-[2.5rem] sm:text-[3.5rem]">Login Now</div>
+            <label>User Name:<span className="req text-red-500">*</span> </label><input className='rounded-[20px] text-center' type="text" placeholder="ajay"
+              required />
+            <label>Email Id:<span className="req text-red-500">*</span> </label><input className='rounded-[20px] text-center' type="email"
+              placeholder="ajay@yahoo.com" required />
+                          <label>Phone:<span className="req text-red-500">*</span> </label><input className='rounded-[20px] text-center ' type="tel" inputMode="numeric" 
+              pattern="[0-9]{10}" title="Please enter a 10-digit phone number" placeholder="9876543210" required/>
+            <label>Password:<span className="req text-red-500">*</span> </label><input className='rounded-[20px] text-center' id="pwd" type="password"
+              title="Enter your password" placeholder="*********" required/>
             <div className="submi"><button type='submit' className="submitl bg-white bg-opacity-25 pl-2 pr-2 rounded-[20px]">
               submit
-            </button><div className='error'>{error}</div></div><br />
+            </button><div className='error'>{error}</div></div>
 
           </form>
         </div>

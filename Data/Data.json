@@ -1,11 +1,11 @@
 {"cards":[
-  {"k":1,"linkurl": "/places/pic1.jpg", "locn": "Grand Canyon, Arizona, USA", "price": " $899", "days": "3 days and 2 nights" },
-  {"k":2,"linkurl": "/places/pic2.jpg", "locn": "Machu Picchu, Peru", "price": "$1,299", "days": "5 days and 4 nights" },
-  {"k":3,"linkurl": "/places/pic3.jpg", "locn": "Santorini, Greece", "price": "$1,499", "days": "4 days and 3 nights" },
-  {"k":4,"linkurl": "/places/pic4.jpg", "locn": "Banff National Park, Canada", "price": "$1,099", "days": "3 days and 2 nights" },
-  {"k":5,"linkurl": "/places/pic5.jpg", "locn": "Torres del Paine National Park, Chile", "price": "$1,399", "days": "5 days and 4 nights" },
-  {"k":6,"linkurl": "/places/pic6.jpg", "locn": "Fiordland National Park, New Zealand", "price": "$1,599", "days": "6 days and 5 nights" },
-  {"k":7,"linkurl": "/places/pic7.jpg", "locn": "Iguaçu Falls, Argentina/Brazil", "price": "$1,199", "days": "3 days and 2 nights" },
-  {"k":8,"linkurl": "/places/pic8.jpg", "locn": "Zhangjiajie National Forest Park, China", "price": "$1,099", "days": "4 days and 3 nights" },
-  {"k":9,"linkurl": "/places/pic9.jpg", "locn": "The Dolomites, Italy", "price": "$1,299", "days": "5 days and 4 nights" }
+  {"k":1,"linkurl": "/Assets/places/pic1.jpg", "locn": "Grand Canyon, Arizona, USA", "price": " $899", "days": "3 days and 2 nights" },
+  {"k":2,"linkurl": "/Assets/places/pic2.jpg", "locn": "Machu Picchu, Peru", "price": "$1,299", "days": "5 days and 4 nights" },
+  {"k":3,"linkurl": "/Assets/places/pic3.jpg", "locn": "Santorini, Greece", "price": "$1,499", "days": "4 days and 3 nights" },
+  {"k":4,"linkurl": "/Assets/places/pic4.jpg", "locn": "Banff National Park, Canada", "price": "$1,099", "days": "3 days and 2 nights" },
+  {"k":5,"linkurl": "/Assets/places/pic5.jpg", "locn": "Torres del Paine National Park, Chile", "price": "$1,399", "days": "5 days and 4 nights" },
+  {"k":6,"linkurl": "/Assets/places/pic6.jpg", "locn": "Fiordland National Park, New Zealand", "price": "$1,599", "days": "6 days and 5 nights" },
+  {"k":7,"linkurl": "/Assets/places/pic7.jpg", "locn": "Iguaçu Falls, Argentina/Brazil", "price": "$1,199", "days": "3 days and 2 nights" },
+  {"k":8,"linkurl": "/Assets/places/pic8.jpg", "locn": "Zhangjiajie National Forest Park, China", "price": "$1,099", "days": "4 days and 3 nights" },
+  {"k":9,"linkurl": "/Assets/places/pic9.jpg", "locn": "The Dolomites, Italy", "price": "$1,299", "days": "5 days and 4 nights" }
 ]}
